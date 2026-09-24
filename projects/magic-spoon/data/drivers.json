@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Channel-dependent sentiment split undermines uniform trial appeal",
+    "type": "barrier_driver",
+    "description": "Magic Spoon's satisfaction is not uniform: brand-site reviews are extremely high (4.8/5, 39,000+ reviews) while independent third-party review sites like Trustpilot show much lower satisfaction (2.5/5), driven by recurring complaints about protein-powder aftertaste, 'sickly sweet' flavor, greasy mouthfeel, and dry-mouth texture. A variety-pack trial discount will draw in price-sensitive or curious buyers who are more likely to encounter and be swayed by these off-brand-channel complaints, risking a mismatch between marketing promise and first-taste experience for new trial buyers.",
+    "evidence_ids": [
+      "ev-real-001"
+    ],
+    "evidence_count": 1,
+    "weight": 0.9
+  },
+  {
+    "name": "High per-box price premium raises the stakes of a first purchase, making a trial discount structurally useful",
+    "type": "demand_driver",
+    "description": "Magic Spoon costs 2-3x a standard sugary cereal ($8-10 vs $2-3 per box), which is a meaningful barrier to a first-time purchase. A variety-pack trial discount directly targets this specific friction point by lowering the upfront cost barrier so new buyers can sample multiple flavors before committing to the brand's premium per-bowl pricing, aligning with the brand's own 'per bowl' cost-reframing argument.",
+    "evidence_ids": [
+      "ev-real-002"
+    ],
+    "evidence_count": 1,
+    "weight": 0.85
+  },
+  {
+    "name": "Adoption is driven by protein/macro tracking motivation rather than general cereal-buying habits",
+    "type": "category_tailward",
+    "description": "Reviewers frame Magic Spoon adoption as being driven primarily by health-conscious adults tracking protein and macros, using it as a healthier swap for nostalgic cereal rather than a new category purchase. A variety-pack trial discount is well-suited to this adoption pattern because it lets macro-tracking buyers test flavor variety within a product they've already decided to adopt for functional (protein) reasons, rather than needing to convince them of the category's value from scratch.",
+    "evidence_ids": [
+      "ev-real-003"
+    ],
+    "evidence_count": 1,
+    "weight": 0.82
+  }
+]

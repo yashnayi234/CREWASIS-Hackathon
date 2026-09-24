@@ -1,0 +1,23 @@
+{
+  "category": "sleep wellness / mouth tape (DTC)",
+  "peers": [
+    {
+      "competitor": "somnifix",
+      "platform": "instagram",
+      "audience_size": 120000,
+      "reason": "Direct product competitor (mouth strips for sleep), same DTC-only distribution model as Hostage Tape. Audience size is an estimate pending real collection, not a measured figure."
+    },
+    {
+      "competitor": "dream_recovery",
+      "platform": "tiktok",
+      "audience_size": 65000,
+      "reason": "Direct product competitor in the same mouth-taping category, comparable DTC scale and TikTok-led growth strategy. Audience size is an estimate pending real collection."
+    },
+    {
+      "competitor": "solid8_sleep",
+      "platform": "instagram",
+      "audience_size": 40000,
+      "reason": "Direct product competitor and active comparison-content publisher in this niche. Smaller audience scale, included to keep the peer set from over-indexing on the two largest players. Audience size is an estimate pending real collection."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "recommendation_id": "rec-001",
+  "action": "Launch variety-pack trial discount",
+  "category": "High-Protein Cereal",
+  "brand": "Magic Spoon",
+  "hazra_score": 0.8,
+  "signal": {
+    "topic": "magic_spoon",
+    "trend_stage": "accelerating"
+  }
+}

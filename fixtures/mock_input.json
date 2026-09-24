@@ -1,0 +1,11 @@
+{
+  "recommendation_id": "rec-001",
+  "action": "Test nasal-breathing recovery messaging",
+  "category": "sleep wellness / mouth tape (DTC)",
+  "brand": "Hostage Tape",
+  "hazra_score": 0.83,
+  "signal": {
+    "topic": "nasal_breathing",
+    "trend_stage": "accelerating"
+  }
+}

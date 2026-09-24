@@ -1,0 +1,38 @@
+{
+  "project": "ridge-wallet",
+  "reference_date": "2026-09-22",
+  "window": {
+    "recent_days": [
+      0,
+      29
+    ],
+    "prior_days": [
+      30,
+      59
+    ],
+    "min_per_window": 3
+  },
+  "signal": "review cadence (commercial momentum), NOT the spec's social-engagement velocity -- theme-agnostic and counted per window rather than measured as a median engagement rate",
+  "peers": {
+    "ekster": {
+      "competitor": "ekster",
+      "platform": "judge.me",
+      "domain": "ekster.com",
+      "reviews_sampled": 90,
+      "oldest_review_date": "2026-01-19",
+      "sample_spans_days": 246,
+      "recent_0_29d": 0,
+      "prior_30_59d": 1
+    },
+    "trayvax": {
+      "competitor": "trayvax",
+      "platform": "stamped.io",
+      "domain": "trayvax.com",
+      "reviews_sampled": 240,
+      "oldest_review_date": "2026-04-21",
+      "sample_spans_days": 154,
+      "recent_0_29d": 65,
+      "prior_30_59d": 42
+    }
+  }
+}

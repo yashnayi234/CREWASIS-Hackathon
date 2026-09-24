@@ -1,0 +1,10 @@
+{
+  "project": "magic-spoon",
+  "generated_at": "2026-09-22T17:07:51+00:00",
+  "backend": "cli",
+  "model": "claude-sonnet-5",
+  "evidence_considered": 3,
+  "evidence_fingerprint": "ba0716b7c3040c519e4431a996d4b226daea9647dce78d567a61950dd7b6bb39",
+  "recommendations": [],
+  "rejected_or_adjusted": []
+}

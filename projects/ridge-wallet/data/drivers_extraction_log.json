@@ -1,0 +1,69 @@
+{
+  "project": "ridge-wallet",
+  "extracted_at": "2026-09-22T16:26:16+00:00",
+  "backend": "cli",
+  "model": "claude-sonnet-5",
+  "evidence_considered": 5,
+  "evidence_ids": [
+    "ev-real-001",
+    "ev-real-002",
+    "ev-real-003",
+    "ev-real-004",
+    "ev-real-005"
+  ],
+  "evidence_fingerprint": "6699c24905e0e3a96d8f6d54a1847749941f602792a8b7d8c2c24e1634f94587",
+  "drivers_kept": [
+    {
+      "name": "Documented durability failures undercut a durability/warranty claim",
+      "type": "barrier_driver",
+      "description": "Ridge's own Trustpilot reviews show recurring complaints that durability under real-world use falls short despite premium materials (a titanium wallet reported denting easily). Testing a durability/lifetime-warranty message risks being contradicted by customers' lived experience, inviting backlash or credibility loss rather than lift.",
+      "evidence_ids": [
+        "ev-real-002"
+      ],
+      "evidence_count": 1,
+      "weight": 0.85
+    },
+    {
+      "name": "Existing praise for durable, compact construction gives the message a credible base",
+      "type": "demand_driver",
+      "description": "The same Trustpilot review base shows customers frequently and spontaneously praising Ridge's durable, compact construction alongside fast support and easy ordering. This existing, unprompted sentiment gives a durability-focused message genuine product truth to draw on rather than requiring the brand to manufacture a new narrative from scratch.",
+      "evidence_ids": [
+        "ev-real-002"
+      ],
+      "evidence_count": 1,
+      "weight": 0.85
+    },
+    {
+      "name": "Long-tenure durability/repairability narratives already resonate in the category",
+      "type": "category_tailward",
+      "description": "Peer reviews independent of Ridge show customers spontaneously narrating multi-year durability and repair/replacement stories (Dango: daily carry since 2017 with a still-available leather-sleeve replacement, four years of 'extreme abuse' with the card-holding function still intact; Trayvax: 'Nevada Test Site proof' framing of raw-steel builds). This indicates longevity/ruggedness is already a purchase story that resonates with category buyers generally, independent of any single brand's messaging choice.",
+      "evidence_ids": [
+        "ev-real-004",
+        "ev-real-005"
+      ],
+      "evidence_count": 2,
+      "weight": 0.85
+    },
+    {
+      "name": "Quality-execution skepticism is a category-wide dynamic, not brand-specific",
+      "type": "category_headwind",
+      "description": "Even a premium-priced peer (Ekster) draws verified-buyer complaints about basic functional/quality execution -- cards sliding out on their own, and a card unexpectedly falling out of the pop-up mechanism 'at this price point I didn't expect this issue.' This shows that premium pricing alone doesn't inoculate a wallet brand from quality skepticism in this category, which is a headwind any durability/warranty claim will have to overcome regardless of how well-crafted the message is.",
+      "evidence_ids": [
+        "ev-real-003"
+      ],
+      "evidence_count": 1,
+      "weight": 0.85
+    },
+    {
+      "name": "Premium price point removes cushion if the value story shifts away from materials",
+      "type": "barrier_driver",
+      "description": "Ridge's best-selling wallets are priced at $45, above several category peers' entry points (Trayvax $29.99-$35, Dango accessories $2-$5) and only below Ekster's higher-end SKU ($76). The current recommendation frames this as a test 'vs current premium-material framing' -- but the premium-material story is part of what has justified that $45 price point. If durability/warranty messaging replaces rather than supplements the material story, the brand risks losing its price justification if the new message doesn't land as convincingly.",
+      "evidence_ids": [
+        "ev-real-001"
+      ],
+      "evidence_count": 1,
+      "weight": 0.8
+    }
+  ],
+  "candidates_rejected_or_adjusted": []
+}

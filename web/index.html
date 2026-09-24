@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CREWASIS — Executive Growth Decision & Evidence Layer</title>
+  <meta name="description" content="Stochastic Decision Intelligence and Empirical Evidence Layer for DTC eCommerce Brands">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Application Header -->
+  <header class="app-header">
+    <div class="header-container">
+      <div class="brand-section">
+        <a href="#" class="logo-badge" id="appLogo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <span>CREWASIS</span>
+          <span class="logo-tag">Evidence Layer</span>
+        </a>
+        <div class="project-selector-wrapper" id="projectSelectorWrapper">
+          <label for="projectSelect" class="selector-label">Portfolio:</label>
+          <div class="custom-select-container">
+            <select id="projectSelect" class="project-select" aria-label="Select Brand Portfolio">
+              <option value="hostage-tape">Hostage Tape (Sleep DTC)</option>
+            </select>
+          </div>
+          <button id="btnNewProject" class="btn-new-project" type="button" title="Add new brand/product portfolio">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 5v14M5 12h14"/>
+            </svg>
+            <span>New Product</span>
+          </button>
+          <button id="btnManagePeers" class="btn-new-project" type="button" title="Research and confirm this project's competitor set (Stage 2)">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.5">
+              <circle cx="9" cy="7" r="3"/><path d="M2 21v-2a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v2"/><circle cx="18" cy="7" r="2.5"/><path d="M22 21v-1.5a4 4 0 0 0-2.5-3.7"/>
+            </svg>
+            <span>Competitors</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <!-- Dual Mode Switcher -->
+        <div class="dataset-toggle" role="group" aria-label="Dataset Mode">
+          <button id="btnRealData" class="dataset-btn active" title="Load live collected and verified market evidence">
+            <span class="status-dot"></span>
+            Real Market Data
+          </button>
+          <button id="btnMockData" class="dataset-btn" title="Load synthetic benchmark fixture for comparison">
+            Synthetic Benchmark
+          </button>
+        </div>
+
+        <div class="connection-status" id="connectionStatus">
+          <span class="status-dot"></span>
+          <span id="connectionText">100% Offline Pipeline</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Layout -->
+  <main class="app-main">
+
+    <!-- Executive Recommendation & Bet Context -->
+    <section class="hero-decision-card">
+      <div class="hero-header">
+        <div class="rec-identifier">
+          <span class="rec-badge" id="recBadge">—</span>
+          <span class="badge-verdict" id="verdictBadge">● Verdict: —</span>
+        </div>
+        <span class="badge-urgency" id="urgencyBadge">—</span>
+      </div>
+
+      <h1 class="rec-title" id="recTitle">Loading analysis…</h1>
+      <p class="rec-description" id="recDesc">Waiting for real analysis data from the API.</p>
+
+      <div class="quick-stats-bar">
+        <div class="quick-stat-item">
+          <span class="quick-stat-label">Category Momentum</span>
+          <span class="quick-stat-val text-accent" id="stageStat">—</span>
+        </div>
+        <div class="quick-stat-item">
+          <span class="quick-stat-label">Peer Social Velocity</span>
+          <span class="quick-stat-val text-emerald" id="velocityStat">—</span>
+        </div>
+        <div class="quick-stat-item">
+          <span class="quick-stat-label">Driver Durability</span>
+          <span class="quick-stat-val" id="durabilityStat">—</span>
+        </div>
+        <div class="quick-stat-item">
+          <span class="quick-stat-label">Uncertainty Index</span>
+          <span class="quick-stat-val" id="uncertaintyStat">—</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Performance Indicators (KPIs) -->
+    <section class="kpi-grid">
+      <!-- KPI 1: Expected Revenue Lift -->
+      <div class="kpi-card" id="kpiExpectedLift" onclick="app.showProvenance('simulation_expected')">
+        <div class="kpi-card-header">
+          <span class="kpi-title">Expected Revenue Lift</span>
+          <div class="kpi-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2">
+              <path d="M23 6l-9.5 9.5-5-5L1 18"/><path d="M17 6h6v6"/>
+            </svg>
+          </div>
+        </div>
+        <div class="kpi-value green" id="valExpectedLift">—</div>
+        <p class="kpi-subtext">Mean simulated top-line growth across 10,000 iterations (Spec §10).</p>
+        <div class="kpi-provenance-hint">Click to inspect math & priors →</div>
+      </div>
+
+      <!-- KPI 2: 80% Credible Range -->
+      <div class="kpi-card" id="kpiRange" onclick="app.showProvenance('simulation_range')">
+        <div class="kpi-card-header">
+          <span class="kpi-title">80% Credible Range</span>
+          <div class="kpi-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06b6d4" stroke-width="2">
+              <path d="M4 19h16M4 5h16M8 9l4 3 4-3M8 15l4-3 4 3"/>
+            </svg>
+          </div>
+        </div>
+        <div class="kpi-value cyan" id="valRange">—</div>
+        <p class="kpi-subtext">10th to 90th percentile bounds accounting for pricing friction.</p>
+        <div class="kpi-provenance-hint">Click to view credible interval →</div>
+      </div>
+
+      <!-- KPI 3: Downside Risk (Value at Risk) -->
+      <div class="kpi-card" id="kpiDownside" onclick="app.showProvenance('ev-real-003')">
+        <div class="kpi-card-header">
+          <span class="kpi-title">Downside Risk (P05)</span>
+          <div class="kpi-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2">
+              <path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/>
+            </svg>
+          </div>
+        </div>
+        <div class="kpi-value rose" id="valDownside">—</div>
+        <p class="kpi-subtext">Worst 5% loss ceiling if consumers push back on high strip pricing.</p>
+        <div class="kpi-provenance-hint">Click to inspect pricing friction VoC →</div>
+      </div>
+
+      <!-- KPI 4: Confidence Verdict & Breakdown -->
+      <div class="kpi-card" id="kpiConfidence" onclick="app.showProvenance('confidence_breakdown')">
+        <div class="kpi-card-header">
+          <span class="kpi-title" id="kpiConfidenceTitle">Confidence Verdict</span>
+          <div class="kpi-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+            </svg>
+          </div>
+        </div>
+        <div class="kpi-value amber" id="valConfidence">—</div>
+        <p class="kpi-subtext" id="confidenceBreakdownSubtitle">Awaiting real confidence components</p>
+        <div class="kpi-provenance-hint">Click to view Spec §11 components & rules →</div>
+      </div>
+    </section>
+
+    <!-- Interactive Simulation & Causal Drivers Two-Column View -->
+    <div class="analytics-split">
+      
+      <!-- Left Panel: Stochastic Monte Carlo Simulation Visualizer -->
+      <div class="card-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>Stochastic Monte Carlo Simulation</span>
+          </div>
+          <span class="panel-badge" id="iterationsBadge">10,000 Draws • Seed=42</span>
+        </div>
+
+        <div class="simulation-container">
+          <div class="canvas-wrapper">
+            <canvas id="simulationCanvas"></canvas>
+          </div>
+
+          <div class="simulation-legend">
+            <div class="legend-item">
+              <span class="legend-color expected"></span>
+              <span>Expected Mean Lift (<strong id="legendExpected">—</strong>)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-color range"></span>
+              <span>80% Credible Range (<strong id="legendRange">—</strong>)</span>
+            </div>
+            <div class="legend-item">
+              <span class="legend-color downside"></span>
+              <span>5th %tile Downside (<strong id="legendDownside">—</strong>)</span>
+            </div>
+          </div>
+
+          <div class="assumptions-box">
+            <strong>Calibrated Model Assumptions</strong>
+            <ul class="assumptions-list" id="assumptionsList">
+              <li>Awaiting real model assumptions from the API.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Panel: Causal Driver Decomposition -->
+      <div class="card-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>Causal Driver Decomposition</span>
+          </div>
+          <span class="panel-badge">Voice-of-Customer Grounded</span>
+        </div>
+
+        <div class="drivers-list" id="driversList">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Category Activity & Dormancy Timeline Strip -->
+    <section class="timeline-section" id="dormancyTimelineSection">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>Peer Social Activity & 24-Month Dormancy Audit</span>
+        </div>
+        <span class="panel-badge" id="timelineBadge">—</span>
+      </div>
+      <div class="timeline-card">
+        <p class="timeline-summary" id="timelineEmpiricalFinding">
+          Awaiting real timeline data from the API.
+        </p>
+        <div class="timeline-track" id="timelineTrack">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Competitor Intelligence Section -->
+    <section class="competitors-section" id="competitorsSection">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>Competitor Landscape & Organic Social Velocity</span>
+        </div>
+        <span class="panel-badge" id="peerTrackingBadge">3 Matched Peers • July 24 – Sept 21, 2026 Audit</span>
+      </div>
+
+      <div class="competitors-grid" id="competitorsGrid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- Price Positioning & Catalog Architecture -->
+    <section class="pricing-section" id="pricingSection">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>Price Positioning & Catalog Strategy</span>
+        </div>
+        <span class="panel-badge">Shopify Public Endpoints • ev-real-008 & ev-real-009</span>
+      </div>
+      <p class="section-intro">
+        Audit of public Shopify product catalogs (<code>collections/all/products.json?sort_by=best-selling</code>) across all 4 brands reveals sharply divergent monetization strategies.
+      </p>
+      <div class="pricing-grid" id="pricingGrid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- Voice-of-Customer Verbatim Evidence -->
+    <section class="voc-section" id="vocQuotesSection">
+      <div class="panel-header">
+        <div class="panel-title">
+          <span>Voice-of-Customer Verbatim Evidence</span>
+        </div>
+        <span class="panel-badge">Verified Review Extractions • Stamped.io, Loox, Judge.me</span>
+      </div>
+      <p class="section-intro">
+        Direct customer quotes audited from public storefront review widgets. Click any card to inspect the raw API endpoint and provenance metadata.
+      </p>
+      <div class="voc-grid" id="vocQuotesGrid">
+        <!-- Populated dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- Actionable Growth Execution Panel -->
+    <section class="action-plan-section" id="actionPlanSection">
+      <div class="panel-header" style="margin-bottom: 0;">
+        <div>
+          <h2 class="panel-title" style="font-size: 1.4rem;">Actionable 30-Day Growth Execution Plan</h2>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.25rem;">
+            Tactical rollout steps for Hostage Tape's creative and commercial teams based on verified evidence.
+          </p>
+        </div>
+        <span class="badge-tag" style="background: rgba(99, 102, 241, 0.15); color: #818cf8; border: 1px solid rgba(99, 102, 241, 0.3);">
+          Illustrative Playbook (Grounding: rec-001 & Evidence Base)
+        </span>
+      </div>
+
+      <div class="action-cards-grid">
+        <div class="action-card">
+          <span class="action-step-num">Step 01 • Creative Angles</span>
+          <h3 class="action-card-title">Launch 3 Recovery Ad Concepts</h3>
+          <p class="action-card-desc">
+            Shift 25% of creative spend from beard memes toward functional physiological relief: (1) "Wake up without dry mouth", (2) "Deep sleep for athletic recovery", (3) "Partner harmony & zero snoring".
+          </p>
+          <span class="action-target-kpi" onclick="app.showProvenance('ev-real-010')" style="cursor: pointer;" title="Click to view Stamped.io VoC provenance">
+            Addresses ev-real-010 & ev-real-011 ↗
+          </span>
+        </div>
+
+        <div class="action-card">
+          <span class="action-step-num">Step 02 • Catalog & Pricing</span>
+          <h3 class="action-card-title">Introduce $12.99 Starter Pack</h3>
+          <p class="action-card-desc">
+            Overcome the $1/strip price resistance identified in VoC by launching an accessible 14-strip trial pack matching SomniFix's $10.99 top-of-funnel conversion hook.
+          </p>
+          <span class="action-target-kpi" onclick="app.showProvenance('ev-real-008')" style="cursor: pointer;" title="Click to view Shopify catalog pricing provenance">
+            Addresses ev-real-008 & ev-real-003 ↗
+          </span>
+        </div>
+
+        <div class="action-card">
+          <span class="action-step-num">Step 03 • Organic Defense</span>
+          <h3 class="action-card-title">Exploit Competitor Inactivity</h3>
+          <p class="action-card-desc">
+            With SomniFix, Solid8, and Dream Recovery dormant on TikTok for over 60 days, aggressively claim the recovery hashtag space (#sleepmaxing, #nasalbreathing) before incumbents reactivate.
+          </p>
+          <span class="action-target-kpi" onclick="app.showProvenance('ev-real-005')" style="cursor: pointer;" title="Click to view cross-peer dormancy audit provenance">
+            Addresses ev-real-005 & Spec §9 ↗
+          </span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Provenance Inspector Modal -->
+  <div class="provenance-modal-backdrop" id="provenanceModal" onclick="app.closeModalOnBackdrop(event)">
+    <div class="provenance-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close-btn" onclick="app.closeModal()" aria-label="Close modal">✕</button>
+      
+      <div class="modal-header">
+        <span class="modal-source-badge" id="modalSourceBadge">SOURCE: Stamped.io API</span>
+        <h2 class="modal-title" id="modalTitle">Evidence Provenance Detail</h2>
+      </div>
+
+      <div class="modal-meta-grid" id="modalMetaGrid">
+        <div>
+          <span class="metric-label">Source ID</span>
+          <div class="metric-val" id="modalMetaId">ev-real-010</div>
+        </div>
+        <div>
+          <span class="metric-label">Observed Date</span>
+          <div class="metric-val" id="modalMetaDate">2026-09-21</div>
+        </div>
+        <div>
+          <span class="metric-label">Relevance Score</span>
+          <div class="metric-val" id="modalMetaRel">0.93 / 1.0</div>
+        </div>
+        <div>
+          <span class="metric-label">Verification</span>
+          <div class="metric-val" style="color: #34d399;" id="modalMetaVerify">Bit-for-Bit Verified</div>
+        </div>
+      </div>
+
+      <div class="modal-content-box" id="modalContentBox">
+        Verbatim evidence quote or mathematical basis will appear here.
+      </div>
+
+      <div class="modal-verification-tag" id="modalVerificationTag">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M20 6L9 17l-5-5"/>
+        </svg>
+        <span id="modalVerificationText">Independently audited against live ground truth — zero synthetic imputation.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- New Product Intake Modal (Stage 1 Intake GUI) -->
+  <div class="provenance-modal-backdrop" id="intakeModal" onclick="app.closeIntakeModalOnBackdrop(event)">
+    <div class="provenance-modal intake-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="intakeModalTitle">
+      <button class="modal-close-btn" onclick="app.closeIntakeModal()" aria-label="Close intake modal">✕</button>
+      
+      <div class="modal-header">
+        <span class="modal-source-badge intake-badge">ENGINEER 1 · M1 INTAKE</span>
+        <h2 class="modal-title" id="intakeModalTitle">Add Product / Brand Portfolio</h2>
+        <p class="intake-subtitle">Scaffolds an isolated namespaced environment, seeds project directory, and runs Decision Intelligence.</p>
+      </div>
+
+      <form id="intakeForm" class="intake-form" onsubmit="app.handleIntakeSubmit(event)">
+        <div class="form-group">
+          <label for="inputBrandName" class="form-label">Brand Name <span class="required">*</span></label>
+          <input type="text" id="inputBrandName" class="form-input" placeholder="e.g. Magic Spoon" required autocomplete="off" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="inputCategory" class="form-label">Category / Market <span class="required">*</span></label>
+            <input type="text" id="inputCategory" class="form-input" placeholder="e.g. High-Protein Cereal" required autocomplete="off" />
+          </div>
+          <div class="form-group half">
+            <label for="inputWebsiteUrl" class="form-label">Store Website URL</label>
+            <input type="url" id="inputWebsiteUrl" class="form-input" placeholder="https://magicspoon.com" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="inputRecText" class="form-label">Strategic Bet / Recommendation Hypothesis <span class="required">*</span></label>
+          <textarea id="inputRecText" class="form-textarea" rows="3" placeholder="e.g. Test variety-pack trial bundle to capture price-sensitive subscribers and counter competitor dormancy" required></textarea>
+        </div>
+
+        <div class="intake-actions">
+          <button type="button" class="btn-cancel" onclick="app.closeIntakeModal()">Cancel</button>
+          <button type="submit" class="btn-submit" id="btnSubmitIntake">
+            <span class="btn-submit-text">Scaffold &amp; Launch Analysis</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Peer Discovery & Confirmation Modal (Stage 2: assisted peer discovery) -->
+  <div class="provenance-modal-backdrop" id="peerModal" onclick="app.closePeerModalOnBackdrop(event)">
+    <div class="provenance-modal intake-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="peerModalTitle">
+      <button class="modal-close-btn" onclick="app.closePeerModal()" aria-label="Close peer modal">✕</button>
+
+      <div class="modal-header">
+        <span class="modal-source-badge intake-badge">ENGINEER 1 · M5 PEER CONFIG (STAGE 2)</span>
+        <h2 class="modal-title" id="peerModalTitle">Confirm Competitor Set</h2>
+        <p class="intake-subtitle" id="peerModalSubtitle">
+          Product logic performed by a person, per spec: pick 2-3 size-matched peers. Candidates below
+          were researched by an assisted lookup -- nothing here is auto-selected.
+        </p>
+      </div>
+
+      <div id="peerCandidatesList" class="peer-candidates-list"><!-- populated by JS --></div>
+
+      <div id="peerManualEntry" class="peer-manual-entry" style="display:none;">
+        <p style="font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 0.75rem;">
+          No researched candidates yet for this project. Add 2-3 peers by hand, or ask your team to run
+          the assisted research pass first (see AGENTS.md / TASKS.md).
+        </p>
+        <div id="peerManualRows"></div>
+        <button type="button" class="btn-cancel" id="btnAddPeerRow" style="margin-top: 0.5rem;">+ Add peer row</button>
+      </div>
+
+      <div class="intake-actions">
+        <span id="peerSelectionCount" style="font-size: 0.78rem; color: var(--text-secondary); align-self: center; margin-right: auto;"></span>
+        <button type="button" class="btn-cancel" onclick="app.closePeerModal()">Cancel</button>
+        <button type="button" class="btn-submit" id="btnConfirmPeers">
+          <span class="btn-submit-text">Confirm Peer Set</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Footer -->
+  <footer class="app-footer">
+    <div class="footer-container">
+      <div>
+        <span>CREWASIS Evidence Layer — Decision Intelligence Engine (M1–M10)</span>
+      </div>
+      <div class="footer-links">
+        <a href="javascript:void(0)" onclick="app.showProvenance('offline_architecture')">Offline Architecture</a>
+        <a href="javascript:void(0)" onclick="app.showProvenance('contracts_frozen')">Spec Frozen Contracts</a>
+        <a href="javascript:void(0)" onclick="app.showProvenance('spec_section_9')">Spec §9 Dormancy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

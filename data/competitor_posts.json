@@ -1,0 +1,173 @@
+[
+  {
+    "competitor": "dream_recovery",
+    "platform": "tiktok",
+    "post_id": "7488446744536124702",
+    "theme": "general",
+    "format": "short_video",
+    "posted_at": "2026-04-01",
+    "audience_size_observed_at_collection": 2458,
+    "raw_engagement": {
+      "likes": 28,
+      "comments": 7,
+      "shares": 2
+    },
+    "engagement_rate": 0.015052888527257934,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@dream_recovery_/video/7488446744536124702",
+    "collection_confidence": 0.6
+  },
+  {
+    "competitor": "dream_recovery",
+    "platform": "tiktok",
+    "post_id": "7485885664014126366",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2026-04-29",
+    "audience_size_observed_at_collection": 2458,
+    "raw_engagement": {
+      "likes": 13,
+      "comments": 1,
+      "shares": 2
+    },
+    "engagement_rate": 0.006509357200976403,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@dream_recovery_/video/7485885664014126366",
+    "collection_confidence": 0.6
+  },
+  {
+    "competitor": "somnifix",
+    "platform": "tiktok",
+    "post_id": "7513226054262132010",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2025-06-07",
+    "audience_size_observed_at_collection": 18800,
+    "raw_engagement": {
+      "likes": 8,
+      "comments": 0,
+      "shares": 1
+    },
+    "engagement_rate": 0.0004787234042553191,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@somnifix/video/7513226054262132010",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "somnifix",
+    "platform": "tiktok",
+    "post_id": "7512476804851027243",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2025-06-05",
+    "audience_size_observed_at_collection": 18800,
+    "raw_engagement": {
+      "likes": 5,
+      "comments": 0,
+      "shares": 1
+    },
+    "engagement_rate": 0.00031914893617021275,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@somnifix/video/7512476804851027243",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "somnifix",
+    "platform": "tiktok",
+    "post_id": "7510256926723165486",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2025-05-30",
+    "audience_size_observed_at_collection": 18800,
+    "raw_engagement": {
+      "likes": 6,
+      "comments": 2,
+      "shares": 0
+    },
+    "engagement_rate": 0.000425531914893617,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@somnifix/video/7510256926723165486",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "somnifix",
+    "platform": "tiktok",
+    "post_id": "7504312428587486506",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2025-05-14",
+    "audience_size_observed_at_collection": 18800,
+    "raw_engagement": {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    "engagement_rate": 5.319148936170213e-05,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@somnifix/video/7504312428587486506",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "somnifix",
+    "platform": "tiktok",
+    "post_id": "7502464010319711534",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2025-05-09",
+    "audience_size_observed_at_collection": 18800,
+    "raw_engagement": {
+      "likes": 3,
+      "comments": 0,
+      "shares": 0
+    },
+    "engagement_rate": 0.00015957446808510637,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@somnifix/video/7502464010319711534",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "solid8_sleep",
+    "platform": "tiktok",
+    "post_id": "7307369498430999839",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2023-11-30",
+    "audience_size_observed_at_collection": 86,
+    "raw_engagement": {
+      "likes": 4,
+      "comments": 0,
+      "shares": 0
+    },
+    "engagement_rate": 0.046511627906976744,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@solid8tape/video/7307369498430999839",
+    "collection_confidence": 0.95
+  },
+  {
+    "competitor": "solid8_sleep",
+    "platform": "tiktok",
+    "post_id": "7301420999696846123",
+    "theme": "nasal_breathing",
+    "format": "short_video",
+    "posted_at": "2023-11-14",
+    "audience_size_observed_at_collection": 86,
+    "raw_engagement": {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0
+    },
+    "engagement_rate": 0.011627906976744186,
+    "collected_at": "2026-09-21",
+    "source_type": "public_post",
+    "source_url": "https://www.tiktok.com/@solid8tape/video/7301420999696846123",
+    "collection_confidence": 0.95
+  }
+]

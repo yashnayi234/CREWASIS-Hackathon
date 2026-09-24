@@ -1,0 +1,26 @@
+{
+  "category": "Minimalist EDC Wallet (DTC)",
+  "peers": [
+    {
+      "competitor": "ekster",
+      "platform": "tiktok",
+      "audience_size": 138900,
+      "reason": "Direct DTC competitor, most frequently cited as Ridge's primary alternative in comparison content",
+      "website_url": "ekster.com"
+    },
+    {
+      "competitor": "trayvax",
+      "platform": "instagram",
+      "audience_size": 133000,
+      "reason": "Direct DTC competitor already leading with a long-warranty claim, directly relevant to testing durability messaging",
+      "website_url": "trayvax.com"
+    },
+    {
+      "competitor": "dango_products",
+      "platform": "instagram",
+      "audience_size": 65000,
+      "reason": "Direct DTC competitor, USA-made premium positioning with explicit lifetime-warranty claim",
+      "website_url": "dangoproducts.com"
+    }
+  ]
+}

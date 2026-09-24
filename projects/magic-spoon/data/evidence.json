@@ -1,0 +1,29 @@
+[
+  {
+    "evidence_id": "ev-real-001",
+    "source": "trustpilot",
+    "type": "consumer_discussion",
+    "content": "Magic Spoon customer sentiment is sharply bifurcated by channel: 39,000+ reviews average 4.8/5 on the brand's own site (taste near-identical to brand-name sugary cereal, holds crunch in milk, no chalky aftertaste), but Trustpilot (32 reviews) averages only 2.5/5, with recurring complaints of a protein-shake-powder aftertaste, a 'sickly sweet' flavor, greasy mouthfeel, and dry-mouth texture even with milk.",
+    "observed_at": "2026-09-22",
+    "relevance": 0.9,
+    "analog": null
+  },
+  {
+    "evidence_id": "ev-real-002",
+    "source": "hip2keto_review",
+    "type": "consumer_discussion",
+    "content": "Magic Spoon runs $8-10 per 7oz box, roughly 2-3x the price of average sugary cereal ($2-3/box). The brand reframes this as $1.95 per bowl and argues higher protein content drives satiety that offsets the upfront premium versus traditional cereal.",
+    "observed_at": "2026-09-22",
+    "relevance": 0.85,
+    "analog": null
+  },
+  {
+    "evidence_id": "ev-real-003",
+    "source": "thequalityedit_review",
+    "type": "consumer_discussion",
+    "content": "Reviewers position Magic Spoon within the broader high-protein, low-sugar better-for-you cereal trend -- explicitly framed as a healthier swap for nostalgic childhood cereal brands rather than a new category, with protein/macro tracking cited as the primary adoption driver among health-conscious adult buyers.",
+    "observed_at": "2026-09-22",
+    "relevance": 0.82,
+    "analog": null
+  }
+]

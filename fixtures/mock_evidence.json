@@ -1,0 +1,72 @@
+[
+  {
+    "evidence_id": "ev-synth-001",
+    "source": "synthetic_placeholder",
+    "type": "consumer_discussion",
+    "content": "Nasal breathing during sleep increasingly framed as a recovery and energy lever, not just a snoring fix",
+    "observed_at": "2026-08-20",
+    "relevance": 0.71
+  },
+  {
+    "evidence_id": "ev-synth-002",
+    "source": "synthetic_placeholder",
+    "type": "consumer_discussion",
+    "content": "Morning grogginess and dry mouth cited as the trigger for trying mouth taping",
+    "observed_at": "2026-08-25",
+    "relevance": 0.68
+  },
+  {
+    "evidence_id": "ev-synth-003",
+    "source": "synthetic_placeholder",
+    "type": "consumer_discussion",
+    "content": "Skepticism thread about adhesive comfort and skin irritation for first-time users",
+    "observed_at": "2026-09-01",
+    "relevance": 0.47
+  },
+  {
+    "evidence_id": "ev-synth-004",
+    "source": "synthetic_placeholder",
+    "type": "consumer_discussion",
+    "content": "Creator content pairing mouth taping with broader sleep-optimization routines (magnesium, cool room, blue light)",
+    "observed_at": "2026-09-05",
+    "relevance": 0.76
+  },
+  {
+    "evidence_id": "ev-synth-005",
+    "source": "synthetic_placeholder",
+    "type": "consumer_discussion",
+    "content": "Comparison content directly pitting adhesive strength against comfort across brands",
+    "observed_at": "2026-09-10",
+    "relevance": 0.8
+  },
+  {
+    "evidence_id": "ev-synth-006",
+    "source": "historical_case_synthetic",
+    "type": "outcome_analog",
+    "content": "Placeholder analog: a DTC wellness brand shifted claim emphasis from a niche symptom fix to a general recovery/energy narrative",
+    "observed_at": "2025-11-01",
+    "relevance": 0.82,
+    "analog": {
+      "category": "sleep wellness / mouth tape (DTC)",
+      "action": "messaging shift to recovery framing",
+      "outcome": "qualitative_positive",
+      "outcome_known": false,
+      "comparability": 0.67
+    }
+  },
+  {
+    "evidence_id": "ev-synth-007",
+    "source": "historical_case_synthetic",
+    "type": "outcome_analog",
+    "content": "Placeholder analog: a sleep-adjacent DTC brand broadened from a single hero product claim to a routine/stack narrative",
+    "observed_at": "2025-06-15",
+    "relevance": 0.63,
+    "analog": {
+      "category": "sleep wellness / mouth tape (DTC)",
+      "action": "routine-based messaging expansion",
+      "outcome": "unknown",
+      "outcome_known": false,
+      "comparability": 0.51
+    }
+  }
+]

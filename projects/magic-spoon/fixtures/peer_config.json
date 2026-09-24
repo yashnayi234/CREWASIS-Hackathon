@@ -1,0 +1,23 @@
+{
+  "category": "High-Protein Cereal",
+  "peers": [
+    {
+      "competitor": "three_wishes",
+      "platform": "instagram",
+      "audience_size": 39800,
+      "reason": "Direct competitor in high-protein, low-sugar cereal DTC category; comparable audience scale (verified via WebSearch, Aug 2026)"
+    },
+    {
+      "competitor": "catalina_crunch",
+      "platform": "instagram",
+      "audience_size": 107000,
+      "reason": "Direct competitor, same functional-cereal DTC positioning; larger but same category and channel strategy"
+    },
+    {
+      "competitor": "offlimits",
+      "platform": "instagram",
+      "audience_size": 18000,
+      "reason": "Direct competitor, same nostalgic-flavor/low-sugar reformulation positioning as Magic Spoon; comparable smaller-scale DTC peer"
+    }
+  ]
+}

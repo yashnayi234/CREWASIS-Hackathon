@@ -1,0 +1,11 @@
+{
+  "recommendation_id": "rec-001",
+  "action": "Test durability/lifetime-warranty messaging vs current premium-material framing",
+  "category": "Minimalist EDC Wallet (DTC)",
+  "brand": "Ridge Wallet",
+  "hazra_score": 0.8,
+  "signal": {
+    "topic": "ridge_wallet",
+    "trend_stage": "accelerating"
+  }
+}

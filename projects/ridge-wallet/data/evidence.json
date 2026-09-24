@@ -1,0 +1,46 @@
+[
+  {
+    "evidence_id": "ev-real-001",
+    "source": "shopify_catalog_audit",
+    "type": "consumer_discussion",
+    "content": "Cross-competitor pricing architecture analysis via public Shopify endpoints (collections/all/products.json?sort_by=best-selling) across Ridge Wallet and 3 peer stores. Ridge Wallet's top sellers: '2.0 Refresh Set - At The Turn' ($45.00-$45.00), '2.0 Refresh Set - Basecamp Orange' ($45.00-$45.00), '2.0 Refresh Set - Forgedfetti' ($45.00-$45.00). Peer pricing: ekster: 'AirTag Cash Band' ($39.00-$39.00), 'AJS Wallet x Ekster' ($76.00-$76.00); trayvax: 'Armored Summit Wallet' ($29.99-$29.99), 'Armored Summit Wallet - Talon Orange' ($35.00-$35.00); dango_products: '.050\" Hex Tip Key L Wrench' ($2.00-$2.00), '22mm Spring Bars' ($5.00-$5.00). This is a factual snapshot of publicly listed prices and best-seller rank only -- it does not establish causality between pricing and sales performance, only what each store currently lists.",
+    "observed_at": "2026-09-22",
+    "relevance": 0.8,
+    "analog": null
+  },
+  {
+    "evidence_id": "ev-real-002",
+    "source": "trustpilot",
+    "type": "consumer_discussion",
+    "content": "Ridge Wallet Trustpilot reviews (ridgewallet.com, 100+ pages of reviews) show a consistent pattern: customers frequently praise fast, helpful support and durable, compact construction, with straightforward ordering and prompt shipping. Recurring complaints center on durability under real-world use despite premium materials (one reviewer reported a titanium wallet denting easily) and usability friction (a tracking-card accessory reported as cumbersome, with unwanted beeping). This is observational sentiment from public reviews, not a controlled study -- it does not establish that any specific product change would resolve these complaints.",
+    "observed_at": "2026-09-22",
+    "relevance": 0.85
+  },
+  {
+    "evidence_id": "ev-real-003",
+    "source": "review_platform_audit",
+    "type": "consumer_discussion",
+    "content": "Customer reviews for ekster via its own public judge.me API (18628 total reviews, 4.83/5.0), platform detected from the live storefront rather than assumed. SAMPLING FRAME: most recent reviews for the store's first listed product, chronological order. PUBLISHED-REVIEW DISTRIBUTION (18628 reviews published on this platform under the identifier queried): 5-star 86.41%, 4-star 10.66%, 3-star 2.37%, 2-star 0.35%, 1-star 0.20%. 2.93% of those published reviews are rated 3-star or below. SAMPLE RETURNED: 30 reviews with review text (5.0-star x18, 4.0-star x5, 3.0-star x7); 6 quoted below, selected one per rating band from the lowest rating upward. MEAN COMPARISON: the returned text-bearing sample averages 4.37 against 4.83 across all published reviews (-0.46). The sample differs from the population on at least two dimensions at once (it is text-bearing only, and drawn from one slice of the feed), so this difference is not attributed to any single cause. VERBATIM (rating shown per quote): [3/5] \"Aravind K.\": \"Cards slide out easily on their own. Would have liked it if there was some mechanism that would hold the cards inside the wallet. Love everything else about it - material, construction, and style\"; [4/5] \"William H.\": \"The stretched out leather of my old wallet was no longer doing its job of securing my multiple important cards and it was time for a change. However, after only a couple of weeks with the Ekster wallet, imagine my surprise when a credit card unexpectedly fell out of the pop-up card access on more than one occasion. A secure hold is what I was looking for, and even with the access slot filled with the max of six cards, the hold does not seem enough. Overall I like the wallet, but at this price point I didn\u2019t expect this issue.\"; [5/5] \"Mike A.\": \"I absolutely love my Ekster Wallet! The quality, design, functionality, and slim profile are all excellent. It looks great, feels well made, and makes carrying my cards and cash so much easier. I honestly can\u2019t think of anything I would change about it. Definitely one of the best wallets I\u2019ve ever owned.\"; [5/5] \"Doug S.\": \"This is my second wallet. They both are amazing\"; [5/5] \"Patricia G.\": \"My husband and son are crazy about the Ekster wallet. One has the brown and the other has black. Striking in appearance and the slender design makes it great to carry whether dressed up or in casual athletic wear.\"; [5/5] \"DINO Q.\": \"I was looking for a very compact wallet for my shirt pocket. I found it in this Ekster. I would differ with the card holding assessment. Mine holds 8 plastic cards and 3 paper cards together comfortably. If I try to add more, we start to bulge - not cool. So, if you can limit your carry to eleven cards - then this is probably for you - enjoy!\". This is a factual snapshot of currently-published customer feedback only -- it does not establish causality between any review theme and sales performance, and no thematic categorization is asserted beyond what the quotes state. [src=review_platform_audit|brand=ekster|platform=judge.me]",
+    "observed_at": "2026-09-22",
+    "relevance": 0.85,
+    "analog": null
+  },
+  {
+    "evidence_id": "ev-real-004",
+    "source": "review_platform_audit",
+    "type": "consumer_discussion",
+    "content": "Customer reviews for trayvax via its own public stamped.io API (46777 total reviews, 5.0/5.0), platform detected from the live storefront rather than assumed. SAMPLING FRAME: first 2 page(s) of the store-wide public widget feed. PUBLISHED-REVIEW DISTRIBUTION: not published by this platform. SAMPLE RETURNED: 60 reviews with review text (5.0-star x60); 6 quoted below, selected one per rating band from the lowest rating upward. VERBATIM (rating shown per quote): [5/5] \"Robert\": \"the color was much darker than the previous one I bought for someone and based on the pictures... but its such a rich dark blue its gorgeous. i have purchased 4 and own 3 of them. would love to see a nice royal purple.\"; [5/5] \"Neda\": \"Incredible product. Been waiting for this.\"; [5/5] \"Pablo V.\": \"Look the wallet and minimalist design.\"; [5/5] \"Joseph R.\": \"The black leather has that old world, high quality feel that just gets better with age. Mine has broken in beautifully, becoming smoother with a nice sheen and character, and while the Ascent may look substantial compared to some of Trayvax\u2019s other wallets, it is actually very compact and easily carries my five cards and some cash. As for the raw steel, forget bombproof, this thing feels Nevada Test Site proof, Area 51 proof, and ready to survive whatever apocalypse comes next.\"; [5/5] \"Elizabeth m.\": \"Love everything about this wallet and what the company is trying to do!! Wallet handles my busy life style and it\u2019s perfect!\"; [5/5] \"Dusten K.\": \"I was a little hesitant moving from the original 1.0 to the new design, but soon learned how much better it is. Absolutely love this wallet. My cards stay put yet are easy to remove when needed. Absolutely would recommend this wallet.\". This is a factual snapshot of currently-published customer feedback only -- it does not establish causality between any review theme and sales performance, and no thematic categorization is asserted beyond what the quotes state. [src=review_platform_audit|brand=trayvax|platform=stamped.io]",
+    "observed_at": "2026-09-22",
+    "relevance": 0.85,
+    "analog": null
+  },
+  {
+    "evidence_id": "ev-real-005",
+    "source": "review_platform_audit",
+    "type": "consumer_discussion",
+    "content": "Customer reviews for dango_products via its own public loox.io API (20 total reviews, rating unavailable), platform detected from the live storefront rather than assumed. SAMPLING FRAME: first page of the public Loox widget, order not disclosed by the platform. PUBLISHED-REVIEW DISTRIBUTION: not published by this platform. SAMPLE RETURNED: no per-review ratings exposed by this platform. VERBATIM: \"David G.\": \"I've carried it daily since 2017 and just change out the leather sleeve every 2-3 years. I'm happy Dango still sells the replacements this many years later.\"; \"Zachary R.\": \"Excellent! Works well and it's very slim.\"; \"Timmothy L.\": \"This wallet has held up to over FOUR YEARS of extreme abuse. When I say extreme, I mean from dragging it across concrete, tossing it across every surface you can think of, anything someone could do to an $80 wallet that would make you believe it's a Dollar Tree wallet - I've done to it. And the main reason I'm replacing the DTEX skin is not because it's falling apart - it can STILL hold my cards, it can still fold in one piece (even though the spine is starting to split) but simply because the...\"; \"Rodney L.\": \"Dango the best\". This is a factual snapshot of currently-published customer feedback only -- it does not establish causality between any review theme and sales performance, and no thematic categorization is asserted beyond what the quotes state. [src=review_platform_audit|brand=dango_products|platform=loox.io]",
+    "observed_at": "2026-09-22",
+    "relevance": 0.85,
+    "analog": null
+  }
+]
