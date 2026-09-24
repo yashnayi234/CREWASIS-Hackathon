@@ -51,7 +51,7 @@ surfaced, not what should happen in theory.
 there is nothing for a teammate to clone. Push it first:
 
 ```bash
-git remote add origin <your-repo-url>
+git remote add origin "https://github.com/yashnayi234/CREWASIS-Hackathon"
 git push -u origin main
 ```
 
